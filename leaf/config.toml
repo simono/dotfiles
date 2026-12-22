@@ -6,3 +6,6 @@
 #
 
 watch = true
+# Rewrap hard-wrapped paragraphs to the window. Shift+B toggles it.
+keep-soft-breaks = false
+width = 100
