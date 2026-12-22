@@ -2,11 +2,11 @@
   ansible.builtin.file:
     path: "~/.config/eza/{{ item | basename | splitext | first }}"
     state: directory
-  loop: "{{ query('fileglob', playbook_dir + '/eza/themes/themes/rose-pine-*.yml') }}"
+  loop: "{{ query('fileglob', playbook_dir + '/eza/rose-pine/dist/rose-pine-*.yml') }}"
 
 - name: "{{ component }} | link config"
   ansible.builtin.file:
     src: "{{ item }}"
     dest: "~/.config/eza/{{ item | basename | splitext | first }}/theme.yml"
     state: link
-  loop: "{{ query('fileglob', playbook_dir + '/eza/themes/themes/rose-pine-*.yml') }}"
+  loop: "{{ query('fileglob', playbook_dir + '/eza/rose-pine/dist/rose-pine-*.yml') }}"

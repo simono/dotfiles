@@ -33,9 +33,6 @@
 [submodule "bat/rose-pine"]
 	path = bat/rose-pine
 	url = https://github.com/rose-pine/tm-theme
-[submodule "eza/themes"]
-	path = eza/themes
-	url = https://github.com/eza-community/eza-themes
 [submodule "vim/pack/my-plugins/start/vim-togglecursor"]
 	path = vim/pack/my-plugins/start/vim-togglecursor
 	url = https://github.com/jszakmeister/vim-togglecursor.git
@@ -54,3 +51,6 @@
 [submodule "git/rose-pine"]
 	path = git/rose-pine
 	url = https://github.com/rose-pine/delta
+[submodule "eza/rose-pine"]
+	path = eza/rose-pine
+	url = https://github.com/rose-pine/eza
