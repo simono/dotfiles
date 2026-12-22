@@ -10,3 +10,10 @@
 --theme=auto:system
 --theme-dark=rose-pine-moon
 --theme-light=rose-pine-dawn
+
+# Names bat doesn't know: the files in the dotfiles repos, and SSH's config.d.
+--map-syntax="**/git/config*:Git Config"
+--map-syntax="**/{.ssh,ssh}/config*:SSH Config"
+--map-syntax="**/{.ssh,ssh}/config.d/*:SSH Config"
+--map-syntax="**/ghostty/config:INI"
+--map-syntax="**/pgcli/config:INI"
