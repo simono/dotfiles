@@ -50,8 +50,8 @@ augroup so_nohlsearch
   autocmd InsertEnter * if v:hlsearch | call feedkeys("\<Cmd>nohlsearch\<CR>", 'm') | endif
 augroup END
 
-" Diffs: line up similar lines
-set diffopt+=linematch:60
+" Diffs: compare as git does, and line up similar lines
+set diffopt+=algorithm:histogram,linematch:60
 
 " Open files at the last cursor position, as in defaults.vim. It has to know the
 " filetype first, to leave commit messages alone.
