@@ -50,6 +50,9 @@ augroup so_nohlsearch
   autocmd InsertEnter * if v:hlsearch | call feedkeys("\<Cmd>nohlsearch\<CR>", 'm') | endif
 augroup END
 
+" Diffs: line up similar lines
+set diffopt+=linematch:60
+
 " Keep backup files
 set backup
 " Enable undo persistence
