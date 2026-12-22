@@ -13,7 +13,7 @@ abbr b bat
 # Highlight help messages
 abbr --position anywhere --description='Page and highlight the help output' -- --help '--help | bat -plhelp'
 
-# Use bat for man pages; it strips the overstriking itself since 0.27.0.
+# Use bat for man pages
 set -gx MANPAGER "bat -plman"
 
 # Make less more usable
