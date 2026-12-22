@@ -55,8 +55,10 @@
 	# Zebra stripes for moved lines, see
 	# https://dandavison.github.io/delta/color-moved-support.html
 	features = zebra-dark
+	syntax-theme = rose-pine-moon
 [delta "light"]
 	features = zebra-light
+	syntax-theme = rose-pine-dawn
 [diff]
 	renames = copies
 	colorMoved = default
