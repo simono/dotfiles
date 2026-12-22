@@ -33,8 +33,13 @@ set nojoinspaces
 
 " Completion mode that is used in insert mode
 set completeopt=longest,menu
+" Complete while typing
+set autocomplete
+set autocompletedelay=200
 " Completion mode that is used on the command line
-set wildmode=longest,list
+set wildmode=longest:full,full
+" Show the matches in a popup and match loosely
+set wildoptions=pum,fuzzy
 
 " Highlight the previous search pattern
 set hlsearch
