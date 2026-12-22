@@ -114,3 +114,5 @@
 [include]
 	path = config.local
 	path = config.themes
+
+# vi: set ft=gitconfig :
