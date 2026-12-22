@@ -51,14 +51,19 @@
 	# show-args hides deleted files: open the commit again with them.
 	view = with-deleted git show --pretty=commit-format-full {commit}
 	start-folded = auto
+	# Shade only the commit column: the TUI ends the shade where the code ends.
+	blame-code-style = syntax
 [delta "dark"]
 	# Zebra stripes for moved lines, see
 	# https://dandavison.github.io/delta/color-moved-support.html
 	features = zebra-dark
 	syntax-theme = rose-pine-moon
+	# The default is plain greys.
+	blame-palette = "#232136 #2a273f #393552"
 [delta "light"]
 	features = zebra-light
 	syntax-theme = rose-pine-dawn
+	blame-palette = "#faf4ed #f2e9e1 #dfdad9"
 [diff]
 	renames = copies
 	colorMoved = default
@@ -79,9 +84,11 @@
 [merge]
 	conflictStyle = zdiff3
 [pager]
+	blame = delta tui
 	diff = delta tui
 	log = delta tui
 	show = delta tui
+	stash = delta tui
 [pretty]
 	commit-format = tformat:%n%n▸ %h %C(blue)%an %C(blue)%ar%C(auto)%d%C(reset)%n%n    %C(green)%s%C(auto)
 	commit-format-full = tformat:%n%n▸ %h %C(blue)%an %C(blue)%ar%C(auto)%d%C(reset)%n%n%w(0,4,4)%C(green)%s%C(reset)%n%+b
