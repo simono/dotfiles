@@ -53,6 +53,18 @@ augroup END
 " Diffs: line up similar lines
 set diffopt+=linematch:60
 
+" Open files at the last cursor position, as in defaults.vim. It has to know the
+" filetype first, to leave commit messages alone.
+filetype plugin indent on
+augroup so_last_position
+  autocmd!
+  autocmd BufReadPost *
+    \ if line("'\"") >= 1 && line("'\"") <= line("$") && !&diff
+    \ && &filetype !~# "commit\\|gitrebase"
+    \ | execute "normal! g`\""
+    \ | endif
+augroup END
+
 " Keep backup files
 set backup
 " Enable undo persistence
