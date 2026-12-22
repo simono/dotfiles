@@ -22,6 +22,9 @@ function __so_vi_normal_mode --on-event fish_prompt
     fish_vi_key_bindings default
 end
 
+# Before the first prompt, when autopair picks the mode to bind its keys in.
+__so_vi_normal_mode
+
 # Open command line in Editor
 bind ctrl-v edit_command_buffer
 
