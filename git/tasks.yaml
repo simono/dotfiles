@@ -11,7 +11,5 @@
   loop:
     - src: "{{ playbook_dir }}/git/config"
       dest: ~/.config/git/config
-    - src: "{{ lookup('env', 'HOMEBREW_PREFIX') }}/share/git-delta/themes.gitconfig"
+    - src: "{{ playbook_dir }}/git/rose-pine/dist/rose-pine.gitconfig"
       dest: ~/.config/git/config.themes
-      enabled: "{{ lookup('env', 'HOMEBREW_PREFIX') | length > 0 }}"
-  when: item.enabled | default(true)

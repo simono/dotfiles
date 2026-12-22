@@ -56,15 +56,20 @@
 	start-folded = auto
 	# Shade only the commit column: the TUI ends the shade where the code ends.
 	blame-code-style = syntax
+# Has its own dark and light sections, so it must come before ours.
+[include]
+	path = config.themes
 [delta "dark"]
-	# Zebra stripes for moved lines, see
-	# https://dandavison.github.io/delta/color-moved-support.html
-	features = zebra-dark
+	features = rose-pine-moon
+	# Moved lines: iris and rose where they were, gold and foam where they are now.
+	# See https://dandavison.github.io/delta/color-moved-support.html
+	map-styles = "bold purple => syntax #3b3551, bold blue => syntax #413345, bold cyan => syntax #433940, bold yellow => syntax #41505f"
 	syntax-theme = rose-pine-moon
 	# The default is plain greys.
 	blame-palette = "#232136 #2a273f #393552"
 [delta "light"]
-	features = zebra-light
+	features = rose-pine-dawn
+	map-styles = "bold purple => syntax #eae2e3, bold blue => syntax #f5e3dc, bold cyan => syntax #f8e7d1, bold yellow => syntax #d1dcda"
 	syntax-theme = rose-pine-dawn
 	blame-palette = "#faf4ed #f2e9e1 #dfdad9"
 [diff]
@@ -116,6 +121,5 @@
 	showStash = true
 [include]
 	path = config.local
-	path = config.themes
 
 # vi: set ft=gitconfig :

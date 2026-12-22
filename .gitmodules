@@ -51,3 +51,6 @@
 [submodule "leaf/rose-pine"]
 	path = leaf/rose-pine
 	url = https://github.com/rose-pine/leaf
+[submodule "git/rose-pine"]
+	path = git/rose-pine
+	url = https://github.com/rose-pine/delta
