@@ -5,6 +5,12 @@
 
 - name: "{{ component }} | link config"
   ansible.builtin.file:
+    src: "{{ playbook_dir }}/bat/config"
+    dest: ~/.config/bat/config
+    state: link
+
+- name: "{{ component }} | link themes"
+  ansible.builtin.file:
     src: "{{ item }}"
     dest: "~/.config/bat/themes/{{ item | basename }}"
     state: link

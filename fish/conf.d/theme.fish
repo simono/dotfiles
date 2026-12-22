@@ -20,9 +20,6 @@ function __so_apply_theme --on-variable fish_terminal_color_theme
         set -f theme_variant dawn
     end
 
-    # For bat; delta has its themes in the git config.
-    set -gx BAT_THEME "rose-pine-$theme_variant"
-
     # delta can detect the background color of the terminal automatically.
     #
     # But this doesn't work when Delta is embedded in other tools or when its

@@ -1,0 +1,12 @@
+# bat configuration file.
+#
+# Location: ~/.config/bat/config
+#
+# Simon Olofsson <simon@olofsson.de>
+#
+
+# Follow the macOS appearance, as Ghostty does. Plain auto ignores the themes
+# below when the output is piped, as in television's previews.
+--theme=auto:system
+--theme-dark=rose-pine-moon
+--theme-light=rose-pine-dawn
