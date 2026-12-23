@@ -98,8 +98,9 @@
 	show = delta tui
 	stash = delta tui
 [pretty]
-	commit-format = tformat:%n%n▸ %h %C(blue)%an %C(blue)%ar%C(auto)%d%C(reset)%n%n    %C(green)%s%C(auto)
-	commit-format-full = tformat:%n%n▸ %h %C(blue)%an %C(blue)%ar%C(auto)%d%C(reset)%n%n%w(0,4,4)%C(green)%s%C(reset)%n%+b
+	# The color goes before the space: delta links only a hash right after one.
+	commit-format = tformat:%n%n▸%C(yellow) %h %C(blue)%an %C(blue)%ar%C(auto)%d%C(reset)%n%n    %C(green)%s%C(auto)
+	commit-format-full = tformat:%n%n▸%C(yellow) %h %C(blue)%an %C(blue)%ar%C(auto)%d%C(reset)%n%n%w(0,4,4)%C(green)%s%C(reset)%n%+b
 [pull]
 	rebase = true
 [push]
